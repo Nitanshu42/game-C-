@@ -1,4 +1,4 @@
-# game-C-
+# game-C++
 
 # 🎮 Raylib Inertia Shape Bouncer
 
